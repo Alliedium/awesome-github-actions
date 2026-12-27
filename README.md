@@ -1,5 +1,6 @@
 # Awesome GitHub Actions
 
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local hygiene CLI, GitHub Action, and MCP server for coding agents: secret scanning, forbidden-pattern gates, lint/test checks, and destructive-command interception.
 This repository serves as a comprehensive collection of GitHub Actions workflow examples. 
 It provides a variety of workflow configurations that demonstrate different use cases and 
 best practices for automating CI/CD processes using GitHub Actions. Each 
